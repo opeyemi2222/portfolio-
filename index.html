@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Opeyemi | Web Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Opeyemi</a>
+
+        <button
+          type="button"
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a href="#home" class="nav-link active">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="#projects" class="nav-link">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section
+      id="home"
+      class="hero d-flex align-items-center text-center text-white"
+    >
+      <div class="container fade-in">
+        <h1 class="display-4 fw-bold">Hi, I'm Opeyemi 👋</h1>
+        <p class="lead">
+          I design and build modern websites for businesses and brands
+        </p>
+        <a href="#projects" class="btn btn-warning mt-3">View My Work</a>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">My Projects</h2>
+
+        <div class="row g-4">
+          <!-- EduBoost -->
+          <div class="col-md-4 fade-in">
+            <div class="project-card">
+              <img
+                src="./images/EDuboost.png"
+                alt="EduBoost Platform"
+                class="img-fluid mb-3"
+              />
+
+              <h5>EduBoost Platform</h5>
+              <p>Educational system with quizzes and learning tools</p>
+
+              <div class="d-flex gap-2">
+                <a
+                  href="https://ambaedu.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-primary btn-sm"
+                >
+                  🌐 Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quiz -->
+          <div class="col-md-4 fade-in">
+            <div class="project-card">
+              <img
+                src="./images/online form.jpg"
+                alt="Student Registration System"
+                class="img-fluid mb-3"
+              />
+
+              <h5>Student Registration System</h5>
+              <p>Online registration form for students with structured data collection</p>
+
+              <div class="d-flex gap-2">
+                <a
+                  href="https://enrollmentformsystem.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-primary btn-sm"
+                >
+                  🌐 Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Result Checker -->
+          <div class="col-md-4 fade-in">
+            <div class="project-card">
+              <img
+                src="./images/resultchecker.jpg"
+                alt="Result Checker"
+                class="img-fluid mb-3"
+              />
+
+              <h5>Result Checker</h5>
+              <p>WAEC-style result checker system</p>
+
+              <div class="d-flex gap-2">
+                <a
+                  href="https://results-checker.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-primary btn-sm"
+                >
+                  🌐 Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-5 bg-dark text-white text-center">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <p>Let's work together</p>
+
+        <a href="https://wa.me/2348152056355" class="btn btn-success mt-2">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <footer class="text-center py-3 bg-black text-white">
+      <p>© 2026 Opeyemi</p>
+    </footer>
+  </body>
+</html>
